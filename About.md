@@ -19,3 +19,15 @@ participants.
 
 This is aimed towards the gaming groups that play by a "let's embark on this
 journey to a random location" kind of style.
+
+## Plans
+
+Planned is the following:
+ - Completion of the Star System Generation as described in the rulebook GURPS
+   Space, available [here](http://www.warehouse23.com/products/SJG31-1002).
+ - Making output to a LaTeX document available, for quick and easy generation of
+   a Star System Dossier, containing tables with all information that might be
+   relevant to the GM.
+ - Eventually (read: far future) I want to bind in GURPS City Stats to work with
+   this, so not only worlds and star systems are generated, but even contain
+   cities and the like!
